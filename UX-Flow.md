@@ -1,4 +1,4 @@
-# SquadUp UX Documentation
+
 
 ## Purpose
 The UX flow of **SquadUp** is designed to offer a simple, intuitive experience that allows users to quickly find, join, or host pickup sports games. The app emphasizes ease of navigation, real-time responsiveness, and smooth transitions between key functionalities such as game discovery, game creation, and messaging.
