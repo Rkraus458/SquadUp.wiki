@@ -1,4 +1,4 @@
-# F. API Documentation
+# API Documentation
 
 ## Purpose
 Document the Web APIs and custom cloud functions used by the SquadUp app, including endpoints, request methods, and data formats used for communication between the frontend and backend.
