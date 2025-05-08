@@ -1,4 +1,4 @@
-## B. Architecture
+##  Architecture
 
 ### Purpose  
 This section outlines the structural design of the **SquadUp** application, highlighting the interaction between the frontend and backend components. The architecture is designed to be scalable, responsive, and real-time, enabling users to create and join pickup games with ease.
